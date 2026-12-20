@@ -1,0 +1,5 @@
+{'file': 's7-42x52-385-17542.json', 'w': 42, 'h': 52, 'side': 52, 'area': 2184, 'count': 385, 'steps': 17542, 'extra': 916, 'missing': 0, 'closure': 1417, 'hits': 0, 'shared': 15243, 'pose': [7, -15, 0], 'limits': [-20, 21, -21, 30]}
+{'file': 's9-42x46-487-18487.json', 'w': 42, 'h': 46, 'side': 46, 'area': 1932, 'count': 487, 'steps': 18487, 'extra': 1079, 'missing': 0, 'closure': 1502, 'hits': 0, 'shared': 15232, 'pose': [13, -16, 3], 'limits': [-19, 22, -17, 28]}
+{'file': 's6-42x50-411-16856.json', 'w': 42, 'h': 50, 'side': 50, 'area': 2100, 'count': 411, 'steps': 16856, 'extra': 892, 'missing': 0, 'closure': 1428, 'hits': 0, 'shared': 15232, 'pose': [2, 26, 2], 'limits': [-19, 22, -21, 28]}
+{'file': 's8-43x50-452-18293.json', 'w': 43, 'h': 50, 'side': 50, 'area': 2150, 'count': 452, 'steps': 18293, 'extra': 968, 'missing': 0, 'closure': 1461, 'hits': 0, 'shared': 15243, 'pose': [-2, 21, 3], 'limits': [-21, 21, -21, 28]}
+PASS: 385 to 466 trajectory and 4 closure checks

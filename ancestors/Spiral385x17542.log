@@ -1,0 +1,3 @@
+'Spiral385x17542.sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spiral385x17542.nonperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spiral385x17542.counterexample385' depends on axioms: [propext, Classical.choice, Quot.sound]
